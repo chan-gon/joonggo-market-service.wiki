@@ -6,13 +6,14 @@
 
 #### Controller와 Service 계층의 역할 분리 - [Click](https://charliecharlie.tistory.com/389)
 
+#### 로그인한 사용자 아이디 가져오기 - [Click](https://dzone.com/articles/how-to-get-current-logged-in-username-in-spring-se)
+
+#### Ajax 비동기 통신에 대한 개념 정리 - [Click](https://charliecharlie.tistory.com/383)
+
 #### 트랜잭션 설정을 통한 데이터 무결성 확보
 
 #### 예외 처리를 어떻게 해야 할까
 
-#### 로그인한 사용자 아이디 가져오기 - [Click](https://dzone.com/articles/how-to-get-current-logged-in-username-in-spring-se)
+#### 파일 업로드 및 삭제 구현
 
 #### 로그인 로직 설계 내용
-
-#### Ajax 비동기 통신에 대한 개념 정리 - [Click](https://charliecharlie.tistory.com/383)
-
