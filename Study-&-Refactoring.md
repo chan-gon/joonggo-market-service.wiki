@@ -18,4 +18,6 @@
 
 * #### 로그인 로직 설계 내용
 
+* #### Oracle -> MySQL 마이그레이션
+
 * #### Redis 적용 - [Click](https://charliecharlie.tistory.com/397)
