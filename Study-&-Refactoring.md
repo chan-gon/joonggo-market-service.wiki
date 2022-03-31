@@ -18,6 +18,8 @@
 
 * #### 로그인 로직 설계 내용
 
+* #### Spring Rest Docs 적용을 통한 API 문서 작성 - [Click](https://charliecharlie.tistory.com/407)
+
 * #### Oracle -> MySQL 마이그레이션 - [Click](https://charliecharlie.tistory.com/398)
 
 * #### Redis 적용 - [Click](https://charliecharlie.tistory.com/397)
