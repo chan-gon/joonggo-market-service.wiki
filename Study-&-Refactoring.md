@@ -22,4 +22,4 @@
 
 * #### Oracle -> MySQL 마이그레이션 - [Click](https://charliecharlie.tistory.com/398)
 
-* #### Redis 적용 - [Click](https://charliecharlie.tistory.com/397)
+* #### Redis 캐싱 기능 적용 - [Click](https://charliecharlie.tistory.com/397)
