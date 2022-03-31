@@ -1,6 +1,6 @@
 ## 구현 및 배포 작업 처리 과정
 
-![서버 전체 구조](https://user-images.githubusercontent.com/83566335/160799474-3e56bce2-fd65-49a9-a30f-bab93a6c7be3.png)
+![서버 전체 구조(배포)](https://user-images.githubusercontent.com/83566335/161044079-8c93c5fc-3940-4a33-a20d-d5937bbb4627.png)
 
 ### 1. 로컬 환경에서 개발이 완료된 코드를 GitHub Repository로 Push.
 ### 2. GitHub는 webhook을 통해 Jenkins 호출.
