@@ -6,7 +6,7 @@
 
 2. GitHub에서 Jenkins 서버로 hook을 날린다.
 
-3. Jenkins에서 Test를 진행하고, 빌드 작업을 수행한다.
+3. Jenkins에서 Test와 빌드 작업을 수행한다.
 
 ## 사용자 요청 처리 과정
 
