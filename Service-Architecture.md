@@ -4,7 +4,7 @@
 
 1. 로컬 환경에서 개발이 완료된 코드를 GitHub Repository로 Push.
 
-2. GitHub는 webhook을 통해 Jenkins 호출.
+2. GitHub에서 Jenkins 서버로 hook을 날리고, Jenkins에서 Test를 진행한다.
 
 3. Jenkins에서 master 브랜치를 가져와서 빌드 작업 수행.
 
