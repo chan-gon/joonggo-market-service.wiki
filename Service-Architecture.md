@@ -4,9 +4,9 @@
 
 1. 로컬 환경에서 개발이 완료된 코드를 GitHub Repository로 Push.
 
-2. GitHub에서 Jenkins 서버로 hook을 날리고, Jenkins에서 Test를 진행한다.
+2. GitHub에서 Jenkins 서버로 hook을 날린다.
 
-3. Jenkins에서 master 브랜치를 가져와서 빌드 작업 수행.
+3. Jenkins에서 Test를 진행하고, 빌드 작업을 수행한다.
 
 ## 사용자 요청 처리 과정
 
