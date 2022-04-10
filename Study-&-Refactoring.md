@@ -14,8 +14,6 @@
 
 * #### 예외 처리를 어떻게 해야 할까
 
-* #### 파일 업로드 및 삭제 구현
-
 * #### 로그인 로직 설계 내용 - [Click](https://charliecharlie.tistory.com/412)
 
 * #### Spring Rest Docs 적용을 통한 API 문서 작성 - [Click](https://charliecharlie.tistory.com/407)
