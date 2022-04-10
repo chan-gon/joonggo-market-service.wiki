@@ -10,7 +10,7 @@
 
 * #### Ajax 비동기 통신에 대한 개념 정리 - [Click](https://charliecharlie.tistory.com/383)
 
-* #### 트랜잭션 설정을 통한 데이터 무결성 확보
+* #### 트랜잭션 설정을 통한 데이터 무결성 확보 - [Click](https://charliecharlie.tistory.com/411)
 
 * #### 예외 처리를 어떻게 해야 할까
 
